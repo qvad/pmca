@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Workspace (generated code)
+/workspace/
+
+# Results (experimental data — not tracked)
+results/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Obsidian
+Obsidian/
+node_modules/
+package*.json
